@@ -1,12 +1,12 @@
 Welcome to the MovieMatch wiki!
 
-## [Feature List](https://github.com/RobertVogue/Movie-Match/wiki/Feature-List)
+## [Feature List](https://github.com/RobertVogue/MovieMatch/wiki/Feature-List)
 List of features needed for the minimum viable product
 
-## [Database Schema](https://github.com/RobertVogue/Movie-Match/wiki/Database-Schema)
+## [Database Schema](https://github.com/RobertVogue/MovieMatch/wiki/Database-Schema)
 
-## [Frontend Routes](https://github.com/RobertVogue/Movie-Match/wiki/Frontend-Routes)
+## [Frontend Routes](https://github.com/RobertVogue/MovieMatch/wiki/Frontend-Routes)
 
-## [Backend Routes](https://github.com/RobertVogue/Movie-Match/wiki/Backend-Routes)
+## [Backend Routes](https://github.com/RobertVogue/MovieMatch/wiki/Backend-Routes)
 
-## [Wire Frame](https://github.com/RobertVogue/Movie-Match/wiki/Wire-Frame)
+## [Wire Frame](https://github.com/RobertVogue/MovieMatch/wiki/Wire-Frame)
