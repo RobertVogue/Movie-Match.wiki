@@ -73,6 +73,7 @@
 | id | integer | Primary Key, Not Null |
 | requesterId | integer | Foreign Key, Not Null |
 | meetingId | integer | Foreign Key, Not Null |
+| body | text | Not Null |
 | createdAt | datetime | Not Null |
 | updatedAt | datetime | Not Null |
 
